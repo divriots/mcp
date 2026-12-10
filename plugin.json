@@ -1,0 +1,17 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "divriots",
+  "displayName": "‹div›RIOTS",
+  "version": "1.0.1",
+  "description": "Convert web pages, HTML and design or document files to editable Figma layers, PDF, PowerPoint, HTML, Photoshop and more.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Convert https://example.com to PowerPoint",
+    "Convert https://example.com/report.pdf to HTML",
+    "What can you convert to what?"
+  ],
+  "author": { "name": "‹div›RIOTS", "url": "https://divriots.com" },
+  "homepage": "https://divriots.com/mcp/",
+  "repository": "https://github.com/divriots/mcp",
+  "keywords": ["convert", "figma", "pdf", "powerpoint", "html", "design"]
+}

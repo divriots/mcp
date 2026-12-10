@@ -26,6 +26,7 @@ It holds the listing files the MCP directories read, not the server's code:
 
 - `server.json`: the [MCP Registry](https://registry.modelcontextprotocol.io/) entry, `com.divriots/mcp`
 - `gemini-extension.json`: the Gemini CLI extension
+- `plugin.json`, `mcp_config.json`: the Antigravity plugin
 - `assets/logo.png`: the icon
 
 ## Links
