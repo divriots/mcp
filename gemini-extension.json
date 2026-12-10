@@ -1,0 +1,10 @@
+{
+  "name": "divriots",
+  "version": "1.0.1",
+  "description": "Convert web pages, HTML and design or document files to PDF, PowerPoint, HTML and more.",
+  "mcpServers": {
+    "divriots": {
+      "httpUrl": "https://mcp.divriots.com/"
+    }
+  }
+}

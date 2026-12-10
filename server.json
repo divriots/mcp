@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.divriots/mcp",
+  "title": "divRIOTS",
+  "description": "Convert web pages, HTML and design or document files to Figma layers, PDF, PowerPoint and more.",
+  "version": "1.0.1",
+  "websiteUrl": "https://divriots.com/mcp.md",
+  "icons": [
+    {
+      "src": "https://divriots.com/apple-touch-icon.png",
+      "mimeType": "image/png",
+      "sizes": ["180x180"]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.divriots.com/"
+    }
+  ]
+}
