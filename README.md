@@ -29,6 +29,8 @@ It holds the listing files the MCP directories read, not the server's code:
 - `plugin.json`, `mcp_config.json`: the Antigravity plugin
 - `assets/logo.png`: the icon
 
+The [MIT license](LICENSE) covers this repository only, not the hosted service (see Terms below).
+
 ## Links
 
 - Documentation: https://divriots.com/mcp/

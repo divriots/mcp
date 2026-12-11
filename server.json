@@ -3,8 +3,8 @@
   "name": "com.divriots/mcp",
   "title": "divRIOTS",
   "description": "Convert web pages, HTML and design or document files to Figma layers, PDF, PowerPoint and more.",
-  "version": "1.0.1",
-  "websiteUrl": "https://divriots.com/mcp.md",
+  "version": "1.0.2",
+  "websiteUrl": "https://divriots.com/mcp/",
   "icons": [
     {
       "src": "https://divriots.com/apple-touch-icon.png",
