@@ -1,0 +1,10 @@
+{
+  "name": "divriots",
+  "description": "Convert web pages, HTML and design or document files to editable Figma layers, PDF, PowerPoint, HTML, Photoshop and more.",
+  "version": "1.0.2",
+  "author": { "name": "‹div›RIOTS", "url": "https://divriots.com" },
+  "homepage": "https://divriots.com/mcp/",
+  "repository": "https://github.com/divriots/mcp",
+  "license": "MIT",
+  "keywords": ["convert", "figma", "pdf", "powerpoint", "html", "design"]
+}

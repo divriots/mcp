@@ -1,0 +1,46 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "divriots",
+  "version": "1.0.2",
+  "description": "Convert web pages, HTML and design or document files to editable Figma layers, PDF, PowerPoint, HTML, Photoshop or PNG, and preview them in the chat.",
+  "author": {
+    "name": "‹div›RIOTS",
+    "url": "https://divriots.com"
+  },
+  "homepage": "https://divriots.com/mcp/",
+  "repository": "https://github.com/divriots/mcp",
+  "license": "MIT",
+  "keywords": [
+    "figma",
+    "convert",
+    "pdf",
+    "powerpoint",
+    "psd",
+    "html",
+    "design"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "divRIOTS",
+        "shortDescription": "Convert and preview anything",
+        "longDescription": "Convert a file (PDF, PSD, AI, Figma, After Effects, Word, PowerPoint…) or a web page into another format, and preview it right in the chat.\n\nGive a link, paste HTML or attach a file: PDF, Photoshop, Illustrator, Adobe XD, InDesign (IDML), Figma (.fig), PowerPoint, Word, Keynote, Visio, CorelDRAW, EPS, CAD, After Effects and more. Get it back as editable Figma layers, PDF, PowerPoint, HTML, layered Photoshop, PNG or an After Effects script; a web page also as Figma Make.\n\nThe result shows in a card: the Figma render with Copy to Figma, or the file to download. From a finished conversion, the card exports to any other format without converting again.\n\nFor designers and developers who move work between tools. You sign in with ‹div›RIOTS ONE; conversions use the credits of the account you connect. Text in a Photoshop export is pixels, and a conversion's fidelity depends on the source file.",
+        "developerName": "‹div›RIOTS",
+        "category": "Productivity",
+        "capabilities": [],
+        "websiteURL": "https://divriots.com",
+        "supportURL": "https://divriots.com/mcp/chatgpt.md",
+        "privacyPolicyURL": "https://divriots.com/legal/code.to.design/privacy/",
+        "termsOfServiceURL": "https://divriots.com/legal/code.to.design/terms/",
+        "defaultPrompt": [
+          "Convert https://example.com to Figma",
+          "Turn this PSD into a PowerPoint",
+          "What can you convert to what?"
+        ],
+        "brandColor": "#1717E5",
+        "logo": "./assets/logo.png",
+        "composerIcon": "./assets/logo.png"
+      }
+    }
+  }
+}
