@@ -2,7 +2,7 @@
   "$schema": "https://antigravity.google/schemas/v1/plugin.json",
   "name": "divriots",
   "displayName": "‹div›RIOTS",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "license": "MIT",
   "description": "Convert web pages, HTML and design or document files to editable Figma layers, PDF, PowerPoint, HTML, Photoshop and more.",
   "logo": "assets/logo.png",
