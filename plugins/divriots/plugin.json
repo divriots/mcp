@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "divriots",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Convert web pages, HTML and design or document files to editable Figma layers, PDF, PowerPoint, HTML, Photoshop or PNG, and preview them in the chat.",
   "author": {
     "name": "‹div›RIOTS",
@@ -29,7 +29,7 @@
         "category": "Productivity",
         "capabilities": [],
         "websiteURL": "https://divriots.com",
-        "supportURL": "https://divriots.com/mcp/chatgpt.md",
+        "supportURL": "https://divriots.com/mcp/docs/#support",
         "privacyPolicyURL": "https://divriots.com/legal/code.to.design/privacy/",
         "termsOfServiceURL": "https://divriots.com/legal/code.to.design/terms/",
         "defaultPrompt": [

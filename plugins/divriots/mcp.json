@@ -8,6 +8,9 @@
         "com.openai": {
           "auth": {
             "type": "oauth",
+            "authorizationUrl": "https://mcp.divriots.com/auth",
+            "tokenUrl": "https://mcp.divriots.com/token",
+            "registrationUrl": "https://mcp.divriots.com/reg",
             "client": { "mode": "dcr" }
           }
         }
