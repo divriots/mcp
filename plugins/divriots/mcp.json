@@ -1,0 +1,20 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "divriots": {
+      "type": "streamable-http",
+      "url": "https://mcp.divriots.com/",
+      "extensions": {
+        "com.openai": {
+          "auth": {
+            "type": "oauth",
+            "authorizationUrl": "https://mcp.divriots.com/auth",
+            "tokenUrl": "https://mcp.divriots.com/token",
+            "registrationUrl": "https://mcp.divriots.com/reg",
+            "client": { "mode": "dcr" }
+          }
+        }
+      }
+    }
+  }
+}
