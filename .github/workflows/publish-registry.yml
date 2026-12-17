@@ -1,0 +1,24 @@
+name: Publish to the MCP Registry
+
+on:
+  push:
+    branches: [main]
+    paths: [server.json]
+  workflow_dispatch:
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install mcp-publisher
+        run: curl -fsSL https://github.com/modelcontextprotocol/registry/releases/latest/download/mcp-publisher_linux_amd64.tar.gz | tar xz mcp-publisher
+      - name: Publish
+        env:
+          MCP_REGISTRY_PRIVATE_KEY: ${{ secrets.MCP_REGISTRY_PRIVATE_KEY }}
+        run: |
+          umask 077
+          printf '%s' "$MCP_REGISTRY_PRIVATE_KEY" > key.hex
+          ./mcp-publisher login dns --domain divriots.com --private-key-file key.hex
+          ./mcp-publisher publish
+          rm key.hex
